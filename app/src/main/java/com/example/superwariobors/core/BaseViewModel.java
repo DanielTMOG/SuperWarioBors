@@ -4,8 +4,8 @@ import androidx.lifecycle.LiveData;
 import androidx.lifecycle.MutableLiveData;
 import androidx.lifecycle.ViewModel;
 
-import com.example.testapp.services.DatabaseService;
-import com.example.testapp.services.IDatabaseService;
+//import com.example.testapp.services.DatabaseService;
+//import com.example.testapp.services.IDatabaseService;
 
 /**
  * Base class for every screen ViewModel. Gives subclasses the shared {@link IDatabaseService}
@@ -16,7 +16,7 @@ public abstract class BaseViewModel extends ViewModel {
     /**
      * The shared database service used for database operations.
      */
-    protected final IDatabaseService databaseService = DatabaseService.getInstance();
+//    protected final IDatabaseService databaseService = DatabaseService.getInstance();
 
     /**
      * The latest error message, or null when there is none.

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "12712468191",
+    "project_id": "superwariobors",
+    "storage_bucket": "superwariobors.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:12712468191:android:5e0f836b1fec6fec2a536a",
+        "android_client_info": {
+          "package_name": "com.example.superwariobors"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB4Ph7YZDPf68Lu0uPulKpZXYaCozZFeRw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
