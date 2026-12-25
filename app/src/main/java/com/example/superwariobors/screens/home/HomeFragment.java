@@ -40,4 +40,9 @@ public class HomeFragment extends BaseFragment<HomeViewModel> {
     protected String getTitle() {
         return "";
     }
+
+    @Override
+    protected boolean shouldShowBackButton() {
+        return false;
+    }
 }

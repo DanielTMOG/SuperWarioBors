@@ -14,6 +14,7 @@ import android.view.ViewGroup;
 
 import com.example.superwariobors.R;
 import com.example.superwariobors.core.BaseFragment;
+import com.example.superwariobors.screens.landing.LandingFragment;
 
 public class SplashFragment extends BaseFragment<SplashViewModel> {
 
@@ -33,11 +34,17 @@ public class SplashFragment extends BaseFragment<SplashViewModel> {
     public void onViewCreated(@NonNull View view, @Nullable Bundle savedInstanceState) {
         super.onViewCreated(view, savedInstanceState);
         viewModel = getViewModel(SplashViewModel.class);
+        navigationHost.navigateTo(LandingFragment.newInstance(), false);
     }
 
     @NonNull
     @Override
     protected String getTitle() {
         return "";
+    }
+
+    @Override
+    protected boolean shouldShowBackButton() {
+        return false;
     }
 }

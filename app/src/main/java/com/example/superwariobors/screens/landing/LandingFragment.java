@@ -40,4 +40,9 @@ public class LandingFragment extends BaseFragment<LandingViewModel> {
     protected String getTitle() {
         return "";
     }
+
+    @Override
+    protected boolean shouldShowBackButton() {
+        return false;
+    }
 }
